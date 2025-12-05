@@ -1,6 +1,5 @@
 package com.tecsup.taskmanagerpro.di
 
-import com.google.android.datatransport.runtime.dagger.Module
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.FirebaseFirestore
 import dagger.Module
